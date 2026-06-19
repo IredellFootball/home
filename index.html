@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youth Football League - Launching Soon</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Graduate&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        .font-sports { font-family: 'Graduate', serif; }
+        .font-sans { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="font-sans bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-lime-500 selection:text-slate-900">
+
+    <!-- Top Decorative Bar -->
+    <div class="h-2 bg-gradient-to-r from-lime-500 to-green-600 w-full"></div>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-6 py-16 text-center flex-grow flex flex-col justify-center items-center">
+        
+        <!-- Badge / Tagline -->
+        <span class="inline-block bg-lime-500/10 text-lime-400 font-semibold px-4 py-1.5 rounded-full text-sm uppercase tracking-wider border border-lime-500/20 mb-6">
+            🏆 Coming Fall 2026
+        </span>
+
+        <!-- League Title -->
+        <h1 class="font-sports text-4xl sm:text-6xl uppercase tracking-tight text-white mb-4 drop-shadow-md">
+            Next Generation <br class="hidden sm:inline">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-lime-400 to-green-500">Youth Football</span> League
+        </h1>
+
+        <!-- Pitch Paragraph -->
+        <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+            Building character, teamwork, and champions on and off the gridiron. Registration opens soon for divisions ages 6–14. Sign up to get priority alerts, early-bird pricing, and combine dates.
+        </p>
+
+        <!-- Form Box -->
+        <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700/50 shadow-xl max-w-md w-full backdrop-blur-sm">
+            <h3 class="text-white font-semibold text-lg mb-2">Join the Waitlist</h3>
+            <p class="text-slate-400 text-sm mb-6">Be the first to know when registration kicks off.</p>
+
+            <!-- Action Form (Uses Formspree for free processing) -->
+            <form action="https://formspree.io/f/YOUR_FORMSPREE_ID_HERE" method="POST" class="space-y-4">
+                <div>
+                    <input type="text" name="parent_name" placeholder="Parent / Guardian Name" required 
+                        class="w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-lime-500 text-white transition-colors">
+                </div>
+                <div>
+                    <input type="email" name="email" placeholder="Your Email Address" required 
+                        class="w-full px-4 py-3 bg-slate-900 border border-slate-700 rounded-lg focus:outline-none focus:border-lime-500 text-white transition-colors">
+                </div>
+                <button type="submit" 
+                    class="w-full bg-gradient-to-r from-lime-500 to-green-600 hover:from-lime-400 hover:to-green-500 text-slate-950 font-bold py-3 px-6 rounded-lg shadow-lg shadow-lime-500/20 transition-all duration-200 uppercase tracking-wider text-sm cursor-pointer">
+                    Get Early Access
+                </button>
+            </form>
+        </div>
+
+        <!-- Quick Info Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-16 max-w-2xl w-full border-t border-slate-800 pt-8">
+            <div class="text-center">
+                <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold">Divisions</p>
+                <p class="text-slate-200 font-medium mt-1">Ages 6 to 14</p>
+            </div>
+            <div class="text-center">
+                <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold">Location</p>
+                <p class="text-slate-200 font-medium mt-1">Local County Fields</p>
+            </div>
+            <div class="text-center col-span-2 md:col-span-1">
+                <p class="text-xs uppercase tracking-widest text-slate-500 font-semibold">Focus</p>
+                <p class="text-slate-200 font-medium mt-1">Safety & Fundamentals</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+        <p>&copy; 2026 Next Gen Youth Football. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
